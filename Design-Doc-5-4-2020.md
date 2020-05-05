@@ -1,4 +1,4 @@
-Project Description
+### Project Description
 This game design document describes the details for a 2.5D overhead management game where actors are controlled indirectly to facilitate the building of a rocket.
 
 You are the Master AI in charge of the systems, sub-AI's and personnel in WhiteCliff, the largest self sustained private Lunar Colony. WhiteCliff has been contracted by the US government to construct and launch a new experimental spacecraft, and its launch window is in one Lunar Day. Your goal is to make sure the final components are installed onto the space ship and that it is launched on time. An easy enough task for an AI of your caliber, but complications will soon arise once a peculiar sample from the lunar surface is discovered... 
@@ -63,26 +63,27 @@ Initial version
 This is just the index. You can put everything that comes to mind, we already added the sections that found most useful and come up in almost every game we designed
 
 1.	Characters 
-The reason we start with characters is because you need to introduce them before the Story. If your game doesn’t have Characters and/or Story, you can just jump to the Gameplay section and remove Sections 1 to 3 (or leave them empty).
 
-An example of character descriptions:
-
-“Gnumies are the main characters in this game. These creatures are happy and wealthy, but not greedy. They are wealthy because their ancestry is related to money, or Numismatic, thus their name: Gnumies. They’re hairy and come in a variety of colors.
-Red Gnumies are passionate and break stuff. Yellow Gnumies are electric and jump up and down. Green Gnumies are tranquil, relaxed and easy going. Blue Gnumies are a little sad and grumpy.
-Gnumies also have a lot of arms, anywhere from 1 up to 4, and their arms have hands. They have a firm handshake and can combine when holding hands. Gnumies like rough play and leave everything messy…” 
-You can also add some character artwork here.
 The Master AI is the player's avatar, and is responsible for managing other AIs.  As the Master AI, your job is to oversee (and if needed, repair) the critical systems keeping WhiteCliff operational, assign directives to the various AI's and the machines and personnel under their command, and take manual control of systems like Doors to either lock individuals in or direct others elsewhere. 
 
 AIs are responsible for various tasks throughout the base and are directly controllable by the Master AI.
 
-Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Service teams, Miners, Medics, Botanists, Roboticists, and Nonessentials (administrators, cooks, etc). 
+Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Service teams, Miners, Medics, Botanists, Roboticists, and Nonessentials (administrators, cooks, etc). (Combine roboticists and service teams into one?)
+Function of each type -
+Scientists - research parts needed for spaceship, and research alien infection
+Security - force open doors, fight aliens and marines 
+Miners - mine materials
+Medics - scan for infection, heal damage
+Botanists - maintain plants that give station oxygen
+Service teams - synthesize parts, install parts in ship, repair shipj
+Nonessentials - pure cannon fodder :D 
+
+WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
+
 2.	Story 
-“An important part of the art of storytelling is to create characters that the guests can empathize with easily, for the more the guests can empathize with the characters, the more interesting the events become that happen to those characters.” – Jesse Schell, Book of Lenses
-Having introduced the characters, it’s a good time to talk about the events that will happen throughout the game.
-For example:
-Gnumies are happily playing inside their castle and causing mischief. The Butler is going insane, but everybody is enjoying. Joker makes jokes.
-German is home watching TV and his mother bothers him. So he goes out to spy on the Gnumies. Outside is raining and German is looking envious through the window. 
-A strange mysterious person gives him a key that he can use to enter through a backdoor. He goes in with his army, kidnaps and jails female and baby Gnumies, and kicks everybody else out of the island…
+The game takes place over the course of 1 Lunar Day.
+
+
 
 2.1.	Theme
 “Resonant themes elevate your work from craft to art. An artist is someone who takes you where you could never go alone, and theme is the vehicle for getting there.”
@@ -93,30 +94,33 @@ For example:
 This is a game about sadness and hardships. There are action and happy moments but between each chapter story must progress in a way that clearly state that the Gnumies are sad because they lost their home. It must also have a sense of humor and be funny looking.
 You can skip this section if you think it’s irrelevant for your game.
 
+(Theme needed.  Hard to have space corporations without corporate greed, I guess?)
+
 3.	Story Progression
 
-So, you have a Story, but how will the game take your players through that story. 
- “The world of your game is a thing that exists apart. Your game is a doorway to this magic place that exists only in the imagination of your players” – Jesse Schell, Book of Lenses
-For example:
-The game starts with a short intro scene where the Gnumies are getting kicked out of their homes. Then they land in an island and the first chapter begins.
-The first chapter is the Tutorial. This can be skipped. Here the levels are few and the Butler introduces the user to the mechanics.
-Once the player beats the tutorial he can advance into the First World Forest World. 
-When the player beats the Forest World, he gets the First Key and then can choose to open the Volcano World or Icy Mountain World. Once he defeats one of these worlds….
-It’s very important to develop the world like a place were not only this story, but multiple stories could be happening at the same time. This opens the door for sequels and merchandize.
+The daily status report informs The Master AI (player) that the rocket that is expected to be operational in 1 Lunar Day is almost ready for launch.  The player is introduced to the Task List (optional tutorial) and delivers a part to the spaceship.
+
+On delivery, it is determined that a part breaks and needs to be repaired, materials need to be mined (introduction to miners) before the parts can be synthesized (introduction to service teams).
+
+During mining, mysterious glowing rock is found, take it to holding area.
+
+Story diverges into 2 concurrent paths.
+
+Intruder path:
+
+
+Science path:
 
 
 
 4.	Gameplay
 
-“The game begins with an idea.” - Jesse Schell, Book of Lenses
-This is (probably in 99% of games) the most important section of the GDD. It’s where you describe what your Gameplay (yes, with capital G), will be like.
-Since this section can become humongous, we went ahead and divided it in sub-sections that made sense to us. Of course, this is a very subjective topic and what works for us may not work for you.
 4.1.	Goals
 
 In short, why is the player playing your game? It’s good to add this to a separate section so you don’t have to guess while reading through the whole GDD.
 For example:
-Overall (long term): Help Gnumies return home
-Gameplay (short term): Defeat the enemies, advance to the next level…
+Overall (long term): Build rocket
+Gameplay (short term): Manage station, keep everyone alive
 4.2.	User Skills
 
 This is not the most intuitive section, but it really helps to narrow down your scope if you think about what are the skills your player needs to master in order to play your game. Believe us, writing this list will help you find problems in your Game Design, for example, you may be trying to develop a game for kids but realize you require them to do something that is too advanced for their age, or some inputs may be good for Mobile but not for a Console with a Joystick. Also, if your game is going to have Custom HW built around it, then this list will allow you to figure out what components you’ll need to make it work.
