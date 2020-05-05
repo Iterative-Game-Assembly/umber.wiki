@@ -44,7 +44,7 @@ Function of each type -
 WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
 
 ## 2.	Story 
-The game takes place over the course of 1 Lunar Day.
+The game takes place over the course of 1 Lunar Day.  The main story elements are the complications with rocket and the complications with the intruders, that follow separate story paths that meet up at least once in the middle, but otherwise progress independently of each other.
 
 
 
