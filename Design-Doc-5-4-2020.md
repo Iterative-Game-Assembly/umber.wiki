@@ -70,13 +70,13 @@ AIs are responsible for various tasks throughout the base and are directly contr
 
 Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Service teams, Miners, Medics, Botanists, Roboticists, and Nonessentials (administrators, cooks, etc). (Combine roboticists and service teams into one?)
 Function of each type -
-Scientists - research parts needed for spaceship, and research alien infection
-Security - force open doors, fight aliens and marines 
-Miners - mine materials
-Medics - scan for infection, heal damage
-Botanists - maintain plants that give station oxygen
-Service teams - synthesize parts, install parts in ship, repair shipj
-Nonessentials - pure cannon fodder :D 
+* Scientists - research parts needed for spaceship, and research alien infection
+* Security - force open doors, fight aliens and marines 
+* Miners - mine materials
+* Medics - scan for infection, heal damage
+* Botanists - maintain plants that give station oxygen
+* Service teams - synthesize parts, install parts in ship, repair shipj
+* Nonessentials - pure cannon fodder :D 
 
 WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
 
