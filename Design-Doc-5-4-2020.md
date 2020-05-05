@@ -1,4 +1,4 @@
-# ### Project Description
+# Project Description
 This game design document describes the details for a 2.5D overhead management game where actors are controlled indirectly to facilitate the building of a rocket.
 
 You are the Master AI in charge of the systems, sub-AI's and personnel in WhiteCliff, the largest self sustained private Lunar Colony. WhiteCliff has been contracted by the US government to construct and launch a new experimental spacecraft, and its launch window is in one Lunar Day. Your goal is to make sure the final components are installed onto the space ship and that it is launched on time. An easy enough task for an AI of your caliber, but complications will soon arise once a peculiar sample from the lunar surface is discovered... 
