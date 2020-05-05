@@ -45,6 +45,8 @@ Functions of lesser AIs-
 * Hold cameras to give sight.
 * ???
 
+Intruders are alien antagonists that humans morph into when exposed to the mined fragment.  They kill humans, damage equipment, and lay nests.
+
 WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
 
 ### 1.1 World Definition
