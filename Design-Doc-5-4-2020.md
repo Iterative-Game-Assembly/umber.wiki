@@ -32,14 +32,18 @@ The Master AI is the player's avatar, and is responsible for managing other AIs.
 AIs are responsible for various tasks throughout the base and are directly controllable by the Master AI.
 
 Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Service teams, Miners, Medics, Botanists, Roboticists, and Nonessentials (administrators, cooks, etc). (Combine roboticists and service teams into one?)
-Function of each type -
+Function of each type of person-
 * Scientists - research parts needed for spaceship, and research alien infection
 * Security - force open doors, fight aliens and marines 
 * Miners - mine materials
 * Medics - scan for infection, heal damage
 * Botanists - maintain plants that give station oxygen
-* Service teams - synthesize parts, install parts in ship, repair shipj
+* Service teams - synthesize parts, install parts in ship, repair ship, repair cameras
 * Nonessentials - pure cannon fodder :D 
+
+Functions of lesser AIs-
+* Hold cameras to give sight.
+* ???
 
 WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
 
@@ -51,7 +55,9 @@ List of rooms (or places) in the moon base:
 * Factory (for manufacturing items) (1 or many)
 * Med bay (1)
 * Hydroponics bay (many)
+* (optional) Reactor for power (1 or many)
 
+The facility has cameras at fixed points which can be working on broken, and display an arc of view to the player.
 
 ## 2.	Story 
 The game takes place over the course of 1 Lunar Day.  The main story elements are the complications with rocket and the complications with the intruders, that follow separate story threads that meet up at least once in the middle, but otherwise progress independently of each other.
