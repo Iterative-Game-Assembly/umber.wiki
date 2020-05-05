@@ -43,6 +43,16 @@ Function of each type -
 
 WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
 
+### 1.1 World Definition
+List of rooms (or places) in the moon base:
+* Mine (1 or many)
+* Spaceship launch pad (1)
+* Research Lab (1)
+* Factory (for manufacturing items) (1 or many)
+* Med bay (1)
+* Hydroponics bay (many)
+
+
 ## 2.	Story 
 The game takes place over the course of 1 Lunar Day.  The main story elements are the complications with rocket and the complications with the intruders, that follow separate story threads that meet up at least once in the middle, but otherwise progress independently of each other.
 
