@@ -62,7 +62,7 @@ List of rooms (or places) in the moon base:
 The facility has cameras at fixed points which can be working on broken, and display an arc of view to the player.
 
 ## 2.	Story 
-The game takes place over the course of 1 Lunar Day.  The main story elements are the complications with rocket and the complications with the intruders, that follow separate story threads that meet up at least once in the middle, but otherwise progress independently of each other.
+The game takes place over the course of 1 Lunar Day (roughly 28 Earth days).  The main story elements are the complications with rocket and the complications with the intruders, that follow separate story threads that meet up at least once in the middle, but otherwise progress independently of each other.
 
 
 
