@@ -31,26 +31,38 @@ The Master AI is the player's avatar, and is responsible for managing other AIs.
 
 AIs are responsible for various tasks throughout the base and are directly controllable by the Master AI.
 
-Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Service teams, Miners, Medics, Botanists, Roboticists, and Nonessentials (administrators, cooks, etc). (Combine roboticists and service teams into one?)
+Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Engineers, and Nonessentials (administrators, cooks, etc).
+
 Function of each type of person-
-* Scientists - research parts needed for spaceship, and research alien infection
-* Security - force open doors, fight aliens and marines 
-* Miners - mine materials
-* Medics - scan for infection, heal damage
-* Botanists - maintain plants that give station oxygen
-* Service teams - synthesize parts, install parts in ship, repair ship, repair cameras
+* Scientists - Create parts needed for spaceship, research aliens, 
+* Security - Force open doors, fight aliens and marines 
+* Engineers - synthesize parts, improvise weapons, repair systems in WhiteCliff
 * Nonessentials - pure cannon fodder :D 
 
 Functions of lesser AIs-
 * Hold cameras to give sight.
 * ???
 
-Intruders are alien antagonists that humans morph into when exposed to the mined fragment.  They kill humans, damage equipment, and lay nests.
+Intruders are alien antagonists that humans morph into when exposed to the mined fragment. They kill humans, damage equipment, and lay nests. Their goal appears to be to take over the facility, but their active sabotaging of equipment may hint at both intelligent intent and an ulterior motive.
 
-WhiteCliff is the corporation contracted to run the lunar colony.  (Benevolent?  Evil?  Needs character.  Makes sense for it to be extreme in cost-cutting, but may be too cliche.)
+Function of each type of Intruder-
+* Nestlings - Infect personnel (living or dead) to become Infiltrators or grow into Nestkeepers, can move through vents
+* Infiltrators - Disguise as facility personnel to kill others and sabotage equipment
+* Nestkeepers - Giant aliens that protect Nests and Nestlings
+* Eggs - Hatch into Nestlings given enough time
+
+Space Marines are human soldiers that can appear at some point (when? what conditions?). While they will fight against the Intruders, their real mission is to claim WhiteCliff for the US government and use the alien invasion as a cover up. To that end they will also kill WhiteCliff personnel and take control of key systems and equipment. They do not have full knowledge of Whitecliff's layout, which will slow down their scouting efforts if doors are properly locked. If they reach the Master AI core, the player loses. They are a comparatively small but powerful force, and knowing how to use them effectively to cause the least amount of damage will be another challenge for the player to overcome.
+
+Functions of each type of Space Marine-
+* Scouts - Armed with Stun Pistols, will explore the facility to create a map for the rest of the Marines.
+* Infantry - Armed with SMG's, will protect areas in their control and assault areas of resistance. Will breach locked doors that have areas they have mapped behind them
+* Heavy - Armed with massive laser guns, will make short work of Nestkeepers and drain facility energy recharging, slow to move.
+
+WhiteCliff is the British corporation contracted to run the lunar colony, as well as the name of the colony itself. Its groundbreaking work on self-sufficient systems and its ethical flexibility have made it a hotbed of espionage by corporate rivals, special interest groups, and governments around the world. To combat this, it closely monitors every aspect of life in the colony. This paranoia and Orwellian power structure is the explanation for why they don't call the Military immediately on discovering Extraterrestrial life tearing through their staff and their very expensive facility.
 
 ### 1.1 World Definition
 List of rooms (or places) in the moon base:
+* Entrance lobby/Marine FOB
 * Mine (1 or many)
 * Spaceship launch pad (1)
 * Research Lab (1)
