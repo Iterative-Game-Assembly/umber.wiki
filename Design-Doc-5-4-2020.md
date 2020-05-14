@@ -29,19 +29,15 @@ This is just the index. You can put everything that comes to mind, we already ad
 
 The Master AI is the player's avatar, and is responsible for managing other AIs.  As the Master AI, your job is to oversee (and if needed, repair) the critical systems keeping WhiteCliff operational, assign directives to the various AI's and the machines and personnel under their command, and take manual control of systems like Doors to either lock individuals in or direct others elsewhere. 
 
-AIs are responsible for various tasks throughout the base and are directly controllable by the Master AI.
-
-Workers are humans that can be given tasks but not directly controlled.  They are divided up into Scientists, Security, Engineers, and Nonessentials (administrators, cooks, etc).
+Workers are humans that can be given tasks but not directly controlled.  They are divided up into Xenobiologists, Security, Engineers, and Nonessentials (administrators, cooks, etc).
 
 Function of each type of person-
-* Scientists - Create parts needed for spaceship, research aliens, 
+* Xenobiologists - Maintain hydroponics that create breathable air, Collect spores, research aliens, scan for infection
 * Security - Force open doors, fight aliens and marines 
-* Engineers - synthesize parts, improvise weapons, repair systems in WhiteCliff
-* Nonessentials - pure cannon fodder :D 
+* Engineers - synthesize parts, improvise weapons, repair systems in WhiteCliff, install parts in and repair ship
+* Nonessentials - Mining, later- cannon fodder
 
-Functions of lesser AIs-
-* Hold cameras to give sight.
-* ???
+(Removing lesser AIs)
 
 Intruders are alien antagonists that humans morph into when exposed to the mined fragment. They kill humans, damage equipment, and lay nests. Their goal appears to be to take over the facility, but their active sabotaging of equipment may hint at both intelligent intent and an ulterior motive.
 
